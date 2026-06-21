@@ -1,0 +1,132 @@
+*{
+    padding:0;
+    margin:0;
+}
+
+.manrope {
+  font-family: "Manrope", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.olori{
+  position: relative;
+}
+body{
+  background-color: hsl(210, 46%, 95%);
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  height:100vh;
+}
+
+.main-container{
+  display:grid;
+  grid-template-columns: 1fr 2fr;
+  max-width:1220px;
+  height:400px;
+  background-color: white;
+  justify-content: space-between;
+  border-radius: 20px;
+}
+
+.image-container img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.text-container{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin:50px;
+  font-family: "manrope", sans-serif;
+  text-align:left;
+  word-spacing: 4%;
+  gap:40px;
+}
+
+.text h1{
+  font-size:32px;
+  margin-bottom: 16px;
+  color:hsl(217, 19%, 35%);
+  
+}
+.text p{
+  font-size:24px;
+  color:hsl(214, 17%, 51%);
+}
+.contact-area{
+  display:flex;
+  justify-content: space-between;
+  width:100%;
+}
+.contact-area div{
+  display:flex;
+  flex-direction: row;
+  gap:20px;
+}
+.avatar{
+ width:48px;
+ height:48px;
+ border-radius: 50px;
+}
+.image div{
+  display:flex;
+  flex-direction: column;
+  gap:0;
+}
+.image div h4{
+  font-size:18px;
+  color:hsl(217, 19%, 35%);
+}
+.image div p{
+  font-size:16px;
+  color:hsl(212, 23%, 69%);
+}
+.share{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height:48px;
+  background-color: hsl(210, 46%, 95%);
+  border-radius:50px;
+  border:none;
+}
+.share img{
+  width:24px;
+  height:24px;
+}
+.share:hover{
+  background-color:hsl(214, 17%, 60%);
+}
+.share:active{
+background-color: hsl(217, 19%, 35%);
+color:white;
+}
+#pop-up{
+  background-color:hsl(217, 19%, 35%);
+  color:white;
+  display:flex;
+  flex-direction: row;
+  padding:24px 48px;
+  gap:16px;
+  align-items: center;
+  border-radius: 16px;
+  position:absolute;
+  right:-100px;
+  top:190px;
+}
+#tactics{
+  display:none;
+}
+#pop-up img{
+  width:32px;
+  height:32px;
+}
+#pop-up p{
+  font-family:"manrope", sans-serif;
+  font-size:16px;
+  letter-spacing: 40%;
+  color: hsl(212, 23%, 69%);
+}
